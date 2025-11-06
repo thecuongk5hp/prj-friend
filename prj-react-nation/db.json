@@ -1,0 +1,130 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "cuong",
+      "password": "123456",
+      "fullname": "Nguyễn Thế Cường",
+      "phone": "0912345678",
+      "avatar": "https://example.com/avatar1.jpg",
+      "bio": "Yêu lập trình ",
+      "online": true,
+      "friends": [2],
+      "friendRequests": [3]
+    },
+    {
+      "id": 2,
+      "username": "hien",
+      "password": "654321",
+      "fullname": "Minh Hien",
+      "phone": "0912345679",
+      "avatar": "https://example.com/avatar2.jpg",
+      "bio": "Cuộc sống là những chuyến đi ",
+      "online": false,
+      "friends": [1],
+      "friendRequests": []
+    },
+    {
+      "id": 3,
+      "username": "linh",
+      "password": "111111",
+      "fullname": "Khanh Linh",
+      "phone": "0912345676",
+      "avatar": "https://example.com/avatar3.jpg",
+      "bio": "",
+      "online": true,
+      "friends": [],
+      "friendRequests": []
+    }
+  ],
+
+  "friendRequests": [
+    {
+      "id": 1,
+      "fromUserId": 3,
+      "toUserId": 1,
+      "status": "pending",
+      "timestamp": "2025-11-04"
+    }
+  ],
+
+  "messages": [
+    {
+      "id": 1,
+      "conversationId": 1,
+      "senderId": 1,
+      "receiverId": 2,
+      "content": "Chào Hien!",
+      "type": "text",
+      "timestamp": "2025-11-04"
+    },
+    {
+      "id": 2,
+      "conversationId": 1,
+      "senderId": 2,
+      "receiverId": 1,
+      "content": "Hi Cường! Rảnh không?",
+      "type": "text",
+      "timestamp": "2025-11-04"
+    }
+  ],
+
+  "conversations": [
+    {
+      "id": 1,
+      "members": [1, 2],
+      "lastMessage": "Hi Cường! Rảnh không?",
+      "lastUpdated": "2025-11-04"
+    }
+  ],
+
+  "posts": [
+    {
+      "id": 1,
+      "userId": 1,
+      "content": "Cuối tuần chill nhẹ ",
+      "image": "https://example.com/post1.jpg",
+      "createdAt": "2025-11-04",
+      "likes": [2],
+      "comments": [1]
+    }
+  ],
+
+  "comments": [
+    {
+      "id": 1,
+      "postId": 1,
+      "userId": 2,
+      "content": "Nhìn ngon quá ",
+      "createdAt": "2025-11-04"
+    }
+  ],
+
+  "reactions": [
+    {
+      "id": 1,
+      "messageId": 2,
+      "userId": 1,
+      "emoji": ""
+    }
+  ],
+
+  "notifications": [
+    {
+      "id": 1,
+      "userId": 1,
+      "type": "friendRequest",
+      "content": "Linh đã gửi lời mời kết bạn",
+      "timestamp": "2025-11-04",
+      "isRead": false
+    },
+    {
+      "id": 2,
+      "userId": 2,
+      "type": "message",
+      "content": "Cường đã gửi cho bạn một tin nhắn mới",
+      "timestamp": "2025-11-04",
+      "isRead": true
+    }
+  ]
+}
